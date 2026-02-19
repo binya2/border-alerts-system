@@ -12,5 +12,5 @@ if __name__ == "__main__":
         'main:app',
         host=os.getenv('SERVER_HOST', '0.0.0.0'),
         port=os.getenv('SERVER_PORT', 8000),
-        reload=os.getenv('DEBUG', False),
+        reload=True
     )

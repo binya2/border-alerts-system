@@ -67,7 +67,7 @@ def get_low_visibility_high_activity():
         {
             "$match":
                 {
-                    "visibility_quality": {"$lte": 0.3},
+                    "visibility_quality": {"$lte": 0.4},
                     "people_count": {"$gte": 5}
                 }
         },
