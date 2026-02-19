@@ -9,7 +9,7 @@ from priority_logic import classify_priority
 def run_producer():
     r = get_redis_connection()
 
-    file_path = Path(__file__).resolve().parent.parent / "data/border_alerts.json"
+    file_path = Path(__file__).resolve().parent / "data/border_alerts.json"
 
     while not os.path.exists(file_path):
         print(file_path)
